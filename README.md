@@ -1,2 +1,4 @@
 # NeuralNet_BM
-A music recommendation software, **NeuralNet_BM** is a binary classifier for albums by their lists of tags, utilizing a neural network trainable on the dataset of the user's existing *Liked* / *Disliked* albums.
+**NeuralNet_BM** is a music recommendation software: a binary classifier for albums based on their lists of tags (into **Like** and **Dislike**)
+* utilizes a neural network trainable on the dataset of the user's existing album tastes
+* aims to improve on the recommendation accuracy of the **NaiveBayes_BM** project of the same goal  (https://github.com/samsauder/NaiveBayes_BM)
